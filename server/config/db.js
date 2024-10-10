@@ -9,14 +9,10 @@ dotenv.config();
 // mongo url 
 const DB_URL = process.env.MONGO_URL;
 
-//mongoose.set('strictQuery', false);
+
 
 //connect method 
-mongoose.connect(DB_URL, { 
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
-
-})
+mongoose.connect(DB_URL)
   .then(() => {
     console.log('MongoDB Connected'); // console msgs
   })

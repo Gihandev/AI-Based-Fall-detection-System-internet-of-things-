@@ -3,15 +3,20 @@ const mongoose  = require ("mongoose");
 const stepSchema = new mongoose.Schema({
     steps: {
         type: Number,
-        required: true
+        required: true,
     },
-    Fall: {
+    fall: {
         type: Boolean,
-        required: true
+        default: false,
     },
-    timestamp: { type: Date, 
-        default: Date.now 
-    }
+    independentFall: {
+        type: Boolean,
+        default: false,
+    },
+    timestamp: {
+        type: Date,
+        default: Date.now,
+    },
 });
 
 

@@ -3,7 +3,7 @@ const bodyParser = require('body-parser');
 const cors = require('cors');
 const database = require('./config/db');
 const dotenv = require('dotenv');
-const stepRoutes = require('../server/src/routes/stepRoute');
+const stepRoutes = require('./src/routes/stepRoute');
 
 // load env
 dotenv.config();

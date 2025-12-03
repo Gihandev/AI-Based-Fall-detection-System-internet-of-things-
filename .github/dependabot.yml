@@ -1,0 +1,70 @@
+version: 2
+updates:
+  # ==============
+  # FRONTEND (client)
+  # ==============
+  - package-ecosystem: "npm"
+    directory: "/client"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Asia/Colombo"
+    open-pull-requests-limit: 8
+    reviewers:
+      - "Gihandev"
+    assignees:
+      - "Gihandev"
+    groups:
+      # Core React runtime
+      frontend-core:
+        patterns:
+          - "react"
+          - "react-dom"
+      # Data & UI
+      frontend-utils:
+        patterns:
+          - "axios"
+          - "react-circular-progressbar"
+
+  # ==============
+  # BACKEND (server)
+  # ==============
+  - package-ecosystem: "npm"
+    directory: "/server"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Asia/Colombo"
+    open-pull-requests-limit: 8
+    reviewers:
+      - "Gihandev"
+    assignees:
+      - "Gihandev"
+    groups:
+      # Core server
+      backend-core:
+        patterns:
+          - "express"
+          - "cors"
+          - "body-parser"
+      # Database
+      backend-db:
+        patterns:
+          - "mongoose"
+      # Utilities
+      backend-utils:
+        patterns:
+          - "nodemailer"
+          - "dotenv"
+
+  # ==============
+  # GITHUB ACTIONS
+  # ==============
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
